@@ -4,6 +4,8 @@ macOS 原生 APNs 推送调试工具，专为 iOS / macOS 开发者设计。
 
 支持 **证书（.p12）** 和 **JWT（.p8）** 两种认证方式，覆盖普通推送与 Live Activity 两种模式。
 
+<img width="1727" height="994" alt="截屏2026-06-18 11 31 06" src="https://github.com/user-attachments/assets/89d77c5c-2ac0-415c-99ed-59a42bd86c4f" />
+
 ---
 
 ## 功能特性
